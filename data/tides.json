@@ -1,29 +1,23 @@
 {
     "port": "Royan",
-    "updated": "2026-12-17T22:42:09.874791Z",
+    "updated": "2026-12-18T01:59:57.627490Z",
     "source": "https://maree.info/131",
     "events": [
         {
             "type": "BM",
-            "time": "03h49",
-            "height": "2,36m"
+            "time": "04h51",
+            "height": "2,38m"
         },
         {
             "type": "PM",
-            "time": "10h19",
-            "height": "4,62m",
-            "coefficient": 45
+            "time": "11h23",
+            "height": "4,61m",
+            "coefficient": 44
         },
         {
             "type": "BM",
-            "time": "16h22",
-            "height": "2,27m"
-        },
-        {
-            "type": "PM",
-            "time": "23h00",
-            "height": "4,40m",
-            "coefficient": 44
+            "time": "17h25",
+            "height": "2,26m"
         }
     ]
 }
